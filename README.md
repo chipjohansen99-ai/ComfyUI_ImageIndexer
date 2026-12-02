@@ -3,6 +3,8 @@ A python app that will index your ComfyUI created images and their metadata and 
 
 Simple to install and use. Immensely useful if you have thousands of images that you created in ComfyUI that you need to be able to search and view.
 
+This is a Windows application!
+
 # ComfyUI Image Indexer and Image Browser
 
 There are two parts, and both live in **`D:\ImageIndexer`**:
