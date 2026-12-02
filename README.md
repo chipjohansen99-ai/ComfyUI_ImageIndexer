@@ -1,5 +1,5 @@
 # ComfyUI_ImageIndexer
-A python app that will index your ComfyUI created images and their metadata and store them in a Sql Lite Db. It includes and indexer, an image browser and a full screen slide show. Thank you Claude!
+A python app that will index your ComfyUI created images and their metadata and store them in a Sql Lite Db. It includes an indexer, an image browser and a full screen slide show. Thank you Claude!
 
 Simple to install and use. Immensely useful if you have thousands of images that you created in ComfyUI that you need to be able to search and view.
 
